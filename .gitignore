@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.vvp
+*.vcd
+*.log
+.Xil/
+vivado*.jou
+vivado*.log
+.DS_Store
+Thumbs.db
